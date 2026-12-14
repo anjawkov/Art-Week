@@ -72,12 +72,20 @@ def main():
                          "answerIndex": options.index(a["name"]),
                          "explanation": f"{title} is by {a['name']}. You can see it at: {location}."})
 
+    extras = load("extras")
+    for p in extras.PRICES:
+        assert p["artistId"] in ids, p["artistId"]
+    prices = [{"id": f"price-{i}", **p} for i, p in enumerate(extras.PRICES, 1)]
+    glossary = [{"term": t, "definition": d} for t, d in sorted(extras.GLOSSARY, key=lambda x: x[0].lower())]
+
     content = {"lessons": lessons, "artists": out_artists, "quiz": quiz,
-               "newsSources": lessons_mod.NEWS_SOURCES, "newsKeywords": lessons_mod.NEWS_KEYWORDS}
+               "newsSources": lessons_mod.NEWS_SOURCES, "newsKeywords": lessons_mod.NEWS_KEYWORDS,
+               "prices": prices, "fairs": extras.FAIRS, "glossary": glossary}
     json.dump(content, open(OUT, "w"), ensure_ascii=False, indent=1)
     imgs = sum(len(a["artworks"]) for a in out_artists)
     print(f"artists={len(out_artists)} with_images={sum(1 for a in out_artists if a['artworks'])} "
-          f"images={imgs} lessons={len(lessons)} text_questions={len(quiz)}")
+          f"images={imgs} lessons={len(lessons)} text_questions={len(quiz)} prices={len(prices)} "
+          f"fairs={len(extras.FAIRS)} glossary={len(glossary)}")
 
 
 if __name__ == "__main__":

@@ -13,6 +13,14 @@ Version 1.0 content update:
 - Market Brief with RSS headlines from The Art Newspaper, Artnet News, ARTnews and Artsy.
 - Add your own photos to any artist; they stay on the iPhone and appear in the quiz.
 
+## Version 1.1
+
+- Price Guess: estimate real auction results on a log slider (45 records), also mixed into quizzes unless switched off.
+- Fair calendar 2027 (Art Basel, Frieze, TEFAF) with countdown and preparation tips.
+- Glossary of 40 market terms.
+- Progress tab: streaks, review of wrong answers, badges.
+- Home Screen widget "Artist of the Day" (not available when the app runs inside LiveContainer).
+
 ## How it is built
 
 - SwiftUI, iOS 18 or later, iPhone only.

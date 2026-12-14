@@ -12,6 +12,7 @@ struct TodayView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 28) {
                     header
+                    nextFair
                     marketBrief
                     artistOfTheDay
                     lesson
@@ -36,6 +37,21 @@ struct TodayView: View {
             }
             Spacer()
             Image(systemName: "flame.fill").font(.title).foregroundStyle(.orange)
+        }
+    }
+
+    @ViewBuilder
+    private var nextFair: some View {
+        if let fair = content.upcomingFairs.first {
+            NavigationLink {
+                FairDetailView(fair: fair)
+            } label: {
+                FairRow(fair: fair)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding()
+                    .background(.quaternary.opacity(0.6), in: RoundedRectangle(cornerRadius: 12))
+            }
+            .buttonStyle(.plain)
         }
     }
 
@@ -113,7 +129,8 @@ struct TodayView: View {
         VStack(alignment: .leading, spacing: 10) {
             stepTitle(4, "Quiz", minutes: 3)
             NavigationLink {
-                QuizView(items: QuizEngine(content: content, images: images).make(mode: .mixed, count: 5))
+                QuizView(items: QuizEngine(content: content, images: images)
+                    .make(mode: .mixed, count: 5, includePrices: progress.includePricesInQuiz))
             } label: {
                 Label("Five questions, mostly pictures", systemImage: "photo.on.rectangle.angled")
                     .frame(maxWidth: .infinity)

@@ -9486,5 +9486,708 @@
   "fair",
   "sale",
   "sold"
+ ],
+ "prices": [
+  {
+   "id": "price-1",
+   "artistId": "botticelli",
+   "work": "Portrait of a Young Man Holding a Roundel",
+   "made": "c. 1480",
+   "sale": "Sotheby's New York, January 2021",
+   "usd": 92200000,
+   "note": "One of very few Botticelli portraits in private hands; it came to auction during the pandemic and still set an Old Master record for the artist."
+  },
+  {
+   "id": "price-2",
+   "artistId": "rubens",
+   "work": "The Massacre of the Innocents",
+   "made": "c. 1611",
+   "sale": "Sotheby's London, July 2002",
+   "usd": 76700000,
+   "note": "£49.5 million. The work had been attributed to a follower until scholars restored it to Rubens shortly before the sale."
+  },
+  {
+   "id": "price-3",
+   "artistId": "vermeer",
+   "work": "Young Woman Seated at the Virginals",
+   "made": "c. 1670–72",
+   "sale": "Sotheby's London, July 2004",
+   "usd": 30000000,
+   "note": "£16.2 million. Small and debated for years, but a Vermeer that buyers could actually acquire."
+  },
+  {
+   "id": "price-4",
+   "artistId": "velazquez",
+   "work": "Juan de Pareja",
+   "made": "1650",
+   "sale": "Christie's London, November 1970",
+   "usd": 5500000,
+   "note": "£2.3 million, then a world record for any painting. Today the Met's painting would be worth many times more."
+  },
+  {
+   "id": "price-5",
+   "artistId": "raphael",
+   "work": "Head of a Muse (drawing)",
+   "made": "c. 1510",
+   "sale": "Christie's London, December 2009",
+   "usd": 48000000,
+   "note": "£29.2 million for a chalk drawing: a study for the Vatican fresco Parnassus."
+  },
+  {
+   "id": "price-6",
+   "artistId": "turner",
+   "work": "Rome, from Mount Aventine",
+   "made": "1835",
+   "sale": "Sotheby's London, December 2014",
+   "usd": 47400000,
+   "note": "£30.3 million. Fresh to market after more than a century in one family, in excellent condition."
+  },
+  {
+   "id": "price-7",
+   "artistId": "constable",
+   "work": "The Lock",
+   "made": "1824",
+   "sale": "Christie's London, July 2012",
+   "usd": 35000000,
+   "note": "£22.4 million. One of his large 'six-footer' Stour valley canvases."
+  },
+  {
+   "id": "price-8",
+   "artistId": "manet",
+   "work": "Le Printemps",
+   "made": "1881",
+   "sale": "Christie's New York, November 2014",
+   "usd": 65100000,
+   "note": "Bought by the Getty Museum. A late, small but celebrated portrait of the actress Jeanne Demarsy."
+  },
+  {
+   "id": "price-9",
+   "artistId": "monet",
+   "work": "Meules (Haystacks)",
+   "made": "1890",
+   "sale": "Sotheby's New York, May 2019",
+   "usd": 110700000,
+   "note": "A work from his most famous series; the same picture sold for $2.5 million in 1986."
+  },
+  {
+   "id": "price-10",
+   "artistId": "renoir",
+   "work": "Bal du moulin de la Galette (small version)",
+   "made": "1876",
+   "sale": "Sotheby's New York, May 1990",
+   "usd": 78100000,
+   "note": "Bought by Japanese collector Ryoei Saito at the peak of the Japanese bubble, days after he bought a Van Gogh."
+  },
+  {
+   "id": "price-11",
+   "artistId": "pissarro",
+   "work": "Le Boulevard Montmartre, matinée de printemps",
+   "made": "1897",
+   "sale": "Sotheby's London, February 2014",
+   "usd": 32000000,
+   "note": "£19.9 million. Looted in the Nazi era, restituted, then sold: clean provenance unlocked the value."
+  },
+  {
+   "id": "price-12",
+   "artistId": "morisot",
+   "work": "Après le déjeuner",
+   "made": "1881",
+   "sale": "Christie's New York, February 2013",
+   "usd": 10900000,
+   "note": "At the time the highest price for a woman artist at auction; the estimate was a fraction of the result."
+  },
+  {
+   "id": "price-13",
+   "artistId": "caillebotte",
+   "work": "Jeune homme à sa fenêtre",
+   "made": "1876",
+   "sale": "Christie's New York, November 2021",
+   "usd": 53000000,
+   "note": "Bought by the Getty Museum. Caillebotte's re-rating from 'patron' to top-tier painter."
+  },
+  {
+   "id": "price-14",
+   "artistId": "cezanne",
+   "work": "La Montagne Sainte-Victoire",
+   "made": "1888–90",
+   "sale": "Christie's New York, November 2022",
+   "usd": 137800000,
+   "note": "From the Paul G. Allen collection sale, the biggest single-owner sale in history at about $1.6 billion."
+  },
+  {
+   "id": "price-15",
+   "artistId": "vangogh",
+   "work": "Verger avec cyprès",
+   "made": "1888",
+   "sale": "Christie's New York, November 2022",
+   "usd": 117200000,
+   "note": "Also from the Paul G. Allen collection; a top-tier Arles period work."
+  },
+  {
+   "id": "price-16",
+   "artistId": "seurat",
+   "work": "Les Poseuses (small version)",
+   "made": "1888",
+   "sale": "Christie's New York, November 2022",
+   "usd": 149200000,
+   "note": "Seurat made very few major paintings, so supply is close to zero."
+  },
+  {
+   "id": "price-17",
+   "artistId": "toulouselautrec",
+   "work": "La Blanchisseuse",
+   "made": "1886–87",
+   "sale": "Christie's New York, November 2005",
+   "usd": 22400000,
+   "note": "An early, large oil. His posters, by contrast, sell for thousands."
+  },
+  {
+   "id": "price-18",
+   "artistId": "klimt",
+   "work": "Dame mit Fächer",
+   "made": "1917–18",
+   "sale": "Sotheby's London, June 2023",
+   "usd": 108800000,
+   "note": "£85.3 million, a European auction record at the time. One of his last portraits."
+  },
+  {
+   "id": "price-19",
+   "artistId": "munch",
+   "work": "The Scream (pastel)",
+   "made": "1895",
+   "sale": "Sotheby's New York, May 2012",
+   "usd": 119900000,
+   "note": "The only one of four versions in private hands: iconic image plus scarcity."
+  },
+  {
+   "id": "price-20",
+   "artistId": "kandinsky",
+   "work": "Murnau mit Kirche II",
+   "made": "1910",
+   "sale": "Sotheby's London, March 2023",
+   "usd": 44900000,
+   "note": "£37.2 million. Restituted to the heirs of the original Jewish owners before the sale."
+  },
+  {
+   "id": "price-21",
+   "artistId": "mondrian",
+   "work": "Composition with Red, Blue, Yellow and Black",
+   "made": "1922",
+   "sale": "Sotheby's New York, November 2022",
+   "usd": 51000000,
+   "note": "A classic grid painting with documented history, important for a much-forged style."
+  },
+  {
+   "id": "price-22",
+   "artistId": "modigliani",
+   "work": "Nu couché",
+   "made": "1917–18",
+   "sale": "Christie's New York, November 2015",
+   "usd": 170400000,
+   "note": "Bought by Chinese collector Liu Yiqian: the rise of Asian buyers at the very top."
+  },
+  {
+   "id": "price-23",
+   "artistId": "matisse",
+   "work": "Odalisque couchée aux magnolias",
+   "made": "1923",
+   "sale": "Christie's New York, May 2018",
+   "usd": 80800000,
+   "note": "From the Rockefeller collection; the famous name added a premium across the whole sale."
+  },
+  {
+   "id": "price-24",
+   "artistId": "kirchner",
+   "work": "Berlin Street Scene",
+   "made": "1913",
+   "sale": "Christie's New York, November 2006",
+   "usd": 38000000,
+   "note": "Restituted by a Berlin museum to the heirs, then bought by the Neue Galerie in New York."
+  },
+  {
+   "id": "price-25",
+   "artistId": "gris",
+   "work": "Nature morte à la nappe à carreaux",
+   "made": "1915",
+   "sale": "Christie's London, February 2014",
+   "usd": 57000000,
+   "note": "£34.8 million. Top Cubist works are scarce; the 'third Cubist' can still command big prices."
+  },
+  {
+   "id": "price-26",
+   "artistId": "hokusai",
+   "work": "Under the Wave off Kanagawa (one print)",
+   "made": "c. 1830–32",
+   "sale": "Christie's New York, March 2023",
+   "usd": 2800000,
+   "note": "One woodblock print out of thousands printed. Early, crisp impressions in good colour are rare."
+  },
+  {
+   "id": "price-27",
+   "artistId": "zaowouki",
+   "work": "Juin-Octobre 1985",
+   "made": "1985",
+   "sale": "Sotheby's Hong Kong, September 2018",
+   "usd": 65000000,
+   "note": "HK$510 million. A huge triptych; records for Chinese-French modernists are set in Hong Kong."
+  },
+  {
+   "id": "price-28",
+   "artistId": "zengfanzhi",
+   "work": "The Last Supper",
+   "made": "2001",
+   "sale": "Sotheby's Hong Kong, October 2013",
+   "usd": 23300000,
+   "note": "HK$180.4 million, then a record for contemporary Asian art; a peak of the Chinese boom."
+  },
+  {
+   "id": "price-29",
+   "artistId": "nara",
+   "work": "Knife Behind Back",
+   "made": "2000",
+   "sale": "Sotheby's Hong Kong, October 2019",
+   "usd": 25000000,
+   "note": "HK$195.7 million. Asian collectors pushed his prices up sharply after 2015."
+  },
+  {
+   "id": "price-30",
+   "artistId": "kimwhanki",
+   "work": "Universe 5-IV-71 #200",
+   "made": "1971",
+   "sale": "Christie's Hong Kong, November 2019",
+   "usd": 8800000,
+   "note": "The Korean auction record: a large blue dot diptych."
+  },
+  {
+   "id": "price-31",
+   "artistId": "murakami",
+   "work": "My Lonesome Cowboy",
+   "made": "1998",
+   "sale": "Sotheby's New York, May 2008",
+   "usd": 15200000,
+   "note": "A peak-market result months before the 2008 crash."
+  },
+  {
+   "id": "price-32",
+   "artistId": "rothko",
+   "work": "Orange, Red, Yellow",
+   "made": "1961",
+   "sale": "Christie's New York, May 2012",
+   "usd": 86900000,
+   "note": "Classic colour field with warm reds, the most sought-after Rothko palette."
+  },
+  {
+   "id": "price-33",
+   "artistId": "newman",
+   "work": "Onement VI",
+   "made": "1953",
+   "sale": "Sotheby's New York, May 2013",
+   "usd": 43800000,
+   "note": "A simple-looking 'zip' painting; value comes from its place in art history."
+  },
+  {
+   "id": "price-34",
+   "artistId": "magritte",
+   "work": "L'empire des lumières",
+   "made": "1954",
+   "sale": "Christie's New York, November 2024",
+   "usd": 121200000,
+   "note": "One of 17 oil versions of the idea; a top version from a top collection."
+  },
+  {
+   "id": "price-35",
+   "artistId": "carrington",
+   "work": "Les Distractions de Dagobert",
+   "made": "1945",
+   "sale": "Sotheby's New York, May 2024",
+   "usd": 28500000,
+   "note": "Two years after she was celebrated at the Venice Biennale."
+  },
+  {
+   "id": "price-36",
+   "artistId": "kahlo",
+   "work": "Diego y yo",
+   "made": "1949",
+   "sale": "Sotheby's New York, November 2021",
+   "usd": 34900000,
+   "note": "Few Kahlos can leave Mexico, so works outside the country are scarce."
+  },
+  {
+   "id": "price-37",
+   "artistId": "miro",
+   "work": "Peinture (Etoile Bleue)",
+   "made": "1927",
+   "sale": "Sotheby's London, June 2012",
+   "usd": 37000000,
+   "note": "£23.6 million for a key work of his 'dream paintings'."
+  },
+  {
+   "id": "price-38",
+   "artistId": "picasso",
+   "work": "Les Femmes d'Alger (Version O)",
+   "made": "1955",
+   "sale": "Christie's New York, May 2015",
+   "usd": 179400000,
+   "note": "The final work of a series of 15, his homage to Delacroix."
+  },
+  {
+   "id": "price-39",
+   "artistId": "warhol",
+   "work": "Shot Sage Blue Marilyn",
+   "made": "1964",
+   "sale": "Christie's New York, May 2022",
+   "usd": 195000000,
+   "note": "Proceeds went to a charitable foundation; the record for any 20th-century work at auction."
+  },
+  {
+   "id": "price-40",
+   "artistId": "basquiat",
+   "work": "Untitled",
+   "made": "1982",
+   "sale": "Sotheby's New York, May 2017",
+   "usd": 110500000,
+   "note": "Bought for $19,000 in 1984 and sold to Yusaku Maezawa."
+  },
+  {
+   "id": "price-41",
+   "artistId": "richter",
+   "work": "Abstraktes Bild (809-4)",
+   "made": "1994",
+   "sale": "Sotheby's London, October 2012",
+   "usd": 34000000,
+   "note": "£21.3 million, sold by Eric Clapton, who bought it with two others for $3.4 million in 2001."
+  },
+  {
+   "id": "price-42",
+   "artistId": "hockney",
+   "work": "Portrait of an Artist (Pool with Two Figures)",
+   "made": "1972",
+   "sale": "Christie's New York, November 2018",
+   "usd": 90300000,
+   "note": "For a few months a record for a living artist at auction."
+  },
+  {
+   "id": "price-43",
+   "artistId": "koons",
+   "work": "Rabbit",
+   "made": "1986",
+   "sale": "Christie's New York, May 2019",
+   "usd": 91100000,
+   "note": "Stainless steel, edition of 3 plus an artist's proof, and still the living-artist record."
+  },
+  {
+   "id": "price-44",
+   "artistId": "banksy",
+   "work": "Love is in the Bin",
+   "made": "2006/2018",
+   "sale": "Sotheby's London, October 2021",
+   "usd": 25400000,
+   "note": "£18.6 million. It sold for £1 million in 2018 and shredded itself under the hammer."
+  },
+  {
+   "id": "price-45",
+   "artistId": "kjmarshall",
+   "work": "Past Times",
+   "made": "1997",
+   "sale": "Sotheby's New York, May 2018",
+   "usd": 21100000,
+   "note": "Sold by a Chicago public agency that bought it for $25,000 in 1997."
+  }
+ ],
+ "fairs": [
+  {
+   "id": "abqatar27",
+   "name": "Art Basel Qatar",
+   "city": "Doha",
+   "start": "2027-01-28",
+   "end": "2027-01-30",
+   "confirmed": true,
+   "about": "Art Basel's newest fair, launched in 2026, focused on the Middle East, North Africa and South Asia.",
+   "prep": [
+    "Look at which Western mega-galleries show up: Gulf collectors are a fast-growing buyer group.",
+    "Watch for institutional buyers such as Qatar Museums."
+   ]
+  },
+  {
+   "id": "friezela27",
+   "name": "Frieze Los Angeles",
+   "city": "Santa Monica",
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "confirmed": true,
+   "about": "The West Coast fair, close to Hollywood collectors, with many Los Angeles galleries.",
+   "prep": [
+    "LA galleries such as Blum and David Kordansky are key to watch.",
+    "Read the fair reports as a mood check after a slow year in LA."
+   ]
+  },
+  {
+   "id": "tefaf27",
+   "name": "TEFAF Maastricht",
+   "city": "Maastricht",
+   "start": "2027-03-13",
+   "end": "2027-03-18",
+   "confirmed": true,
+   "about": "The leading fair for Old Masters, antiques and classical art, with a strict vetting committee.",
+   "prep": [
+    "Review lesson 7 on provenance: TEFAF's vetting is famous.",
+    "Old Masters such as Rubens and Rembrandt appear here more than at any other fair."
+   ]
+  },
+  {
+   "id": "abhk27",
+   "name": "Art Basel Hong Kong",
+   "city": "Hong Kong",
+   "start": "2027-03-25",
+   "end": "2027-03-27",
+   "confirmed": true,
+   "about": "The gateway to Asian collectors, with more than 230 galleries in 2027.",
+   "prep": [
+    "Revisit the Contemporary Asia artists: Zao Wou-Ki, Nara, Kusama, Zeng Fanzhi.",
+    "Hong Kong auction week runs around the fair: compare fair prices with auction results.",
+    "Watch Korean and Japanese galleries, a growing part of the fair."
+   ]
+  },
+  {
+   "id": "friezeny27",
+   "name": "Frieze New York",
+   "city": "New York (The Shed)",
+   "start": "2027-05-12",
+   "end": "2027-05-16",
+   "confirmed": true,
+   "about": "A compact fair in Manhattan during the May auction week.",
+   "prep": [
+    "May is the biggest auction month in New York: follow the evening sales.",
+    "Review lesson 3 on guarantees before reading the auction reports."
+   ]
+  },
+  {
+   "id": "abbasel27",
+   "name": "Art Basel",
+   "city": "Basel",
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "confirmed": true,
+   "about": "The most important art fair in the world, with the Unlimited section for large-scale works.",
+   "prep": [
+    "Big sales are reported on the VIP days: watch the first-day reports.",
+    "Review lesson 4 on fairs and lesson 10 on market cycles.",
+    "Look at the Art Basel and UBS Art Market Report, usually published in spring."
+   ]
+  },
+  {
+   "id": "friezeseoul27",
+   "name": "Frieze Seoul",
+   "city": "Seoul",
+   "start": "2027-09-08",
+   "end": "2027-09-12",
+   "confirmed": true,
+   "about": "Frieze's Asian fair, held alongside the Korean fair Kiaf.",
+   "prep": [
+    "Revisit Lee Ufan, Park Seo-bo and Kim Whanki (Dansaekhwa).",
+    "Korea has one of the most active young collector scenes."
+   ]
+  },
+  {
+   "id": "friezelondon27",
+   "name": "Frieze London and Frieze Masters",
+   "city": "London (Regent's Park)",
+   "start": "2027-10-13",
+   "end": "2027-10-17",
+   "confirmed": false,
+   "about": "Frieze London for contemporary art and Frieze Masters for older art, side by side. Dates expected in mid-October.",
+   "prep": [
+    "London's October auctions run at the same time.",
+    "Frieze Masters is a good place to compare Old Master and modern prices."
+   ]
+  },
+  {
+   "id": "abparis27",
+   "name": "Art Basel Paris",
+   "city": "Paris (Grand Palais)",
+   "start": "2027-10-22",
+   "end": "2027-10-24",
+   "confirmed": true,
+   "about": "Art Basel's Paris fair in the restored Grand Palais, a sign of Paris regaining market share after Brexit.",
+   "prep": [
+    "French and European modern art is strong here.",
+    "Review the 19th-century and Modern artists."
+   ]
+  },
+  {
+   "id": "abmiami27",
+   "name": "Art Basel Miami Beach",
+   "city": "Miami Beach",
+   "start": "2027-12-03",
+   "end": "2027-12-05",
+   "confirmed": false,
+   "about": "The American edition, a social highlight with many satellite fairs. Dates expected in early December.",
+   "prep": [
+    "Watch American collectors and Latin American art.",
+    "Year-end mood: Miami reports are read as a verdict on the year."
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Art advisor",
+   "definition": "A consultant who helps collectors buy and sell, often paid by commission."
+  },
+  {
+   "term": "Art-secured lending",
+   "definition": "Loans that use artworks as collateral, offered by banks and auction houses."
+  },
+  {
+   "term": "Artist's proof (AP)",
+   "definition": "Extra copies of an edition kept by the artist, outside the numbered run."
+  },
+  {
+   "term": "Artist's resale right",
+   "definition": "In the EU and UK, a royalty the artist or heirs receive when a work is resold on the market."
+  },
+  {
+   "term": "Attribution",
+   "definition": "Who made a work: 'by', 'workshop of', 'circle of', 'follower of' and 'after' mean very different values."
+  },
+  {
+   "term": "Biennale",
+   "definition": "A large international exhibition held every two years, such as Venice."
+  },
+  {
+   "term": "Blue chip",
+   "definition": "An established artist with a deep, stable market, like a blue-chip stock."
+  },
+  {
+   "term": "Bought in",
+   "definition": "A lot that failed to reach its reserve and stayed unsold."
+  },
+  {
+   "term": "Buyer's premium",
+   "definition": "The fee the buyer pays the auction house on top of the hammer price, often over 25% at lower price levels and lower for very expensive lots."
+  },
+  {
+   "term": "Catalogue raisonné",
+   "definition": "The scholarly, complete list of an artist's known works. Inclusion is often needed to sell a work."
+  },
+  {
+   "term": "Condition report",
+   "definition": "A description of a work's physical state: damage, restoration and overpainting."
+  },
+  {
+   "term": "Consignment",
+   "definition": "Handing a work to a dealer or auction house to sell on your behalf."
+  },
+  {
+   "term": "Deaccession",
+   "definition": "When a museum sells a work from its collection."
+  },
+  {
+   "term": "Edition",
+   "definition": "A set of identical works, such as prints, photographs or bronzes, usually numbered."
+  },
+  {
+   "term": "Emerging artist",
+   "definition": "A young artist early in their career, with high risk and high potential, like venture capital."
+  },
+  {
+   "term": "Estimate",
+   "definition": "The auction house's expected price range (low and high) for a lot."
+  },
+  {
+   "term": "Evening sale",
+   "definition": "The prestige auction session with the most valuable works, usually in New York, London, Hong Kong or Paris."
+  },
+  {
+   "term": "Flipping",
+   "definition": "Reselling a work quickly at auction for profit, often against the gallery's wishes."
+  },
+  {
+   "term": "Freeport",
+   "definition": "A tax-free storage zone (for example Geneva) where art can sit without import duties."
+  },
+  {
+   "term": "Guarantee",
+   "definition": "A promise that the seller receives a minimum price, given by the auction house or a third party."
+  },
+  {
+   "term": "Hammer price",
+   "definition": "The final bid when the auctioneer's hammer falls, before fees."
+  },
+  {
+   "term": "Impression",
+   "definition": "A single print pulled from a plate or woodblock. Early impressions are usually sharper and more valuable."
+  },
+  {
+   "term": "Irrevocable bid",
+   "definition": "A binding bid placed before the sale, often by a third-party guarantor."
+  },
+  {
+   "term": "Kunsthalle",
+   "definition": "An exhibition hall without its own collection, showing changing exhibitions."
+  },
+  {
+   "term": "Lot",
+   "definition": "A single item or group of items offered at auction."
+  },
+  {
+   "term": "Mega-gallery",
+   "definition": "A global gallery with many locations, such as Gagosian, Hauser & Wirth, David Zwirner and Pace."
+  },
+  {
+   "term": "Posthumous cast",
+   "definition": "A bronze cast after the artist's death, usually worth less than a lifetime cast."
+  },
+  {
+   "term": "Primary market",
+   "definition": "The first sale of an artwork, usually by the artist's gallery at a price it sets."
+  },
+  {
+   "term": "Private sale",
+   "definition": "A sale arranged by an auction house or dealer outside a public auction. Prices are usually not published."
+  },
+  {
+   "term": "Provenance",
+   "definition": "The documented history of ownership of a work, from the artist to today."
+  },
+  {
+   "term": "Repeat-sales index",
+   "definition": "A price index built from works sold more than once; it can overstate returns because only some works come back."
+  },
+  {
+   "term": "Reserve",
+   "definition": "The confidential minimum price a seller accepts. Below it, the lot is not sold."
+  },
+  {
+   "term": "Restitution",
+   "definition": "Returning art to the heirs of owners who lost it through persecution, especially in the Nazi era."
+  },
+  {
+   "term": "Right of first refusal",
+   "definition": "A contract term that lets the gallery buy a work back before it is resold."
+  },
+  {
+   "term": "Secondary market",
+   "definition": "Every resale after the first sale, at auction or privately."
+  },
+  {
+   "term": "Seller's commission",
+   "definition": "The fee the seller pays the auction house; for top consignments it is often waived."
+  },
+  {
+   "term": "Third-party guarantee",
+   "definition": "A guarantee from an outside investor, who buys the work if nobody bids more and earns a fee if someone does. Similar to writing a put option."
+  },
+  {
+   "term": "Ultra-contemporary",
+   "definition": "Art by artists born after 1974, a fast-moving market segment."
+  },
+  {
+   "term": "Vetting",
+   "definition": "Expert checks at a fair (such as TEFAF) that works are authentic and correctly described."
+  },
+  {
+   "term": "Waiting list",
+   "definition": "A gallery's list of buyers who want new works by a popular artist."
+  }
  ]
 }

@@ -167,6 +167,7 @@ struct ArtistDetailView: View {
             Button("Save") {
                 if let data = pendingData {
                     images.addUserImage(data: data, artistId: artist.id, title: newTitle)
+                    progress.noteUserImageAdded()
                 }
                 pendingData = nil
             }
