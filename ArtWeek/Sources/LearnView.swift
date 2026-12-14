@@ -63,7 +63,9 @@ struct LessonView: View {
                     Text(lesson.keyTakeaway)
                         .font(.body.weight(.medium))
                     NavigationLink("Check yourself") {
-                        QuizView(questions: content.questions(ids: lesson.quizIds)) {
+                        QuizView(items: content.questions(ids: lesson.quizIds).map {
+                            QuizItem(kind: .text($0), explanation: $0.explanation)
+                        }) {
                             progress.complete(lesson: lesson)
                         }
                     }

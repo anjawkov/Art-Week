@@ -11,23 +11,37 @@ struct Lesson: Codable, Identifiable, Hashable {
     let quizIds: [String]
 }
 
-struct Artwork: Codable, Hashable {
+/// A famous work described in text (used for every artist, also when no image may be shown).
+struct WorkFact: Codable, Hashable {
     let title: String
     let year: String
     let location: String
+}
+
+/// A public-domain image bundled with the app.
+struct Artwork: Codable, Hashable, Identifiable {
+    let file: String
+    let title: String
+    let date: String
+    let source: String
+    let page: String
+    var id: String { file }
 }
 
 struct Artist: Codable, Identifiable, Hashable {
     let id: String
     let name: String
     let lifespan: String
+    let nationality: String
+    let era: String
     let group: String
     let bio: String
     let career: [String]
-    let topWorks: [Artwork]
+    let topWorks: [WorkFact]
     let marketFact: String
     let marketSource: String
     let whyMarketCares: String
+    let artworks: [Artwork]
 }
 
 struct QuizQuestion: Codable, Identifiable, Hashable {
@@ -39,8 +53,21 @@ struct QuizQuestion: Codable, Identifiable, Hashable {
     let explanation: String
 }
 
+struct NewsSource: Codable, Hashable {
+    let name: String
+    let feed: String
+}
+
 struct ContentBundle: Codable {
     let lessons: [Lesson]
     let artists: [Artist]
     let quiz: [QuizQuestion]
+    let newsSources: [NewsSource]
+    let newsKeywords: [String]
+}
+
+/// Groups shown in the Artists tab, in display order.
+enum ArtistGroup {
+    static let order = ["Old Masters", "19th Century", "Modern", "Asian Art", "Surrealism",
+                        "Abstract Expressionism", "Contemporary Asia", "Contemporary"]
 }

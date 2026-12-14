@@ -1,0 +1,336 @@
+[
+ {
+  "id": "botticelli",
+  "name": "Sandro Botticelli",
+  "era": "Old Masters",
+  "aliases": [
+   "Botticelli"
+  ]
+ },
+ {
+  "id": "titian",
+  "name": "Titian",
+  "era": "Old Masters",
+  "aliases": [
+   "Titian"
+  ]
+ },
+ {
+  "id": "durer",
+  "name": "Albrecht Dürer",
+  "era": "Old Masters"
+ },
+ {
+  "id": "bruegel",
+  "name": "Pieter Bruegel the Elder",
+  "era": "Old Masters",
+  "aliases": [
+   "Pieter Bruegel, the elder"
+  ]
+ },
+ {
+  "id": "elgreco",
+  "name": "El Greco",
+  "era": "Old Masters",
+  "aliases": [
+   "El Greco"
+  ]
+ },
+ {
+  "id": "caravaggio",
+  "name": "Caravaggio",
+  "era": "Old Masters",
+  "aliases": [
+   "Caravaggio"
+  ]
+ },
+ {
+  "id": "rubens",
+  "name": "Peter Paul Rubens",
+  "era": "Old Masters"
+ },
+ {
+  "id": "rembrandt",
+  "name": "Rembrandt",
+  "era": "Old Masters",
+  "aliases": [
+   "Rembrandt van Rijn"
+  ]
+ },
+ {
+  "id": "hals",
+  "name": "Frans Hals",
+  "era": "Old Masters"
+ },
+ {
+  "id": "vermeer",
+  "name": "Johannes Vermeer",
+  "era": "Old Masters"
+ },
+ {
+  "id": "velazquez",
+  "name": "Diego Velázquez",
+  "era": "Old Masters",
+  "aliases": [
+   "Velázquez"
+  ]
+ },
+ {
+  "id": "goya",
+  "name": "Francisco de Goya",
+  "era": "Old Masters",
+  "aliases": [
+   "Goya"
+  ]
+ },
+ {
+  "id": "raphael",
+  "name": "Raphael",
+  "era": "Old Masters"
+ },
+ {
+  "id": "shitao",
+  "name": "Shitao",
+  "era": "Chinese Painting"
+ },
+ {
+  "id": "turner",
+  "name": "Joseph Mallord William Turner",
+  "era": "Romanticism"
+ },
+ {
+  "id": "constable",
+  "name": "John Constable",
+  "era": "Romanticism"
+ },
+ {
+  "id": "friedrich",
+  "name": "Caspar David Friedrich",
+  "era": "Romanticism"
+ },
+ {
+  "id": "david",
+  "name": "Jacques-Louis David",
+  "era": "Neoclassicism"
+ },
+ {
+  "id": "ingres",
+  "name": "Jean-Auguste-Dominique Ingres",
+  "era": "Neoclassicism"
+ },
+ {
+  "id": "delacroix",
+  "name": "Eugène Delacroix",
+  "era": "Romanticism"
+ },
+ {
+  "id": "courbet",
+  "name": "Gustave Courbet",
+  "era": "Realism"
+ },
+ {
+  "id": "millet",
+  "name": "Jean-François Millet",
+  "era": "Realism"
+ },
+ {
+  "id": "corot",
+  "name": "Camille Corot",
+  "era": "Realism",
+  "aliases": [
+   "Jean Baptiste Camille Corot",
+   "Camille Corot"
+  ]
+ },
+ {
+  "id": "manet",
+  "name": "Édouard Manet",
+  "era": "Impressionism"
+ },
+ {
+  "id": "monet",
+  "name": "Claude Monet",
+  "era": "Impressionism"
+ },
+ {
+  "id": "renoir",
+  "name": "Auguste Renoir",
+  "era": "Impressionism",
+  "aliases": [
+   "Pierre-Auguste Renoir"
+  ]
+ },
+ {
+  "id": "degas",
+  "name": "Edgar Degas",
+  "era": "Impressionism",
+  "aliases": [
+   "Hilaire Germain Edgar Degas"
+  ]
+ },
+ {
+  "id": "pissarro",
+  "name": "Camille Pissarro",
+  "era": "Impressionism"
+ },
+ {
+  "id": "sisley",
+  "name": "Alfred Sisley",
+  "era": "Impressionism"
+ },
+ {
+  "id": "morisot",
+  "name": "Berthe Morisot",
+  "era": "Impressionism"
+ },
+ {
+  "id": "cassatt",
+  "name": "Mary Cassatt",
+  "era": "Impressionism"
+ },
+ {
+  "id": "caillebotte",
+  "name": "Gustave Caillebotte",
+  "era": "Impressionism"
+ },
+ {
+  "id": "cezanne",
+  "name": "Paul Cézanne",
+  "era": "Post-Impressionism"
+ },
+ {
+  "id": "vangogh",
+  "name": "Vincent van Gogh",
+  "era": "Post-Impressionism"
+ },
+ {
+  "id": "gauguin",
+  "name": "Paul Gauguin",
+  "era": "Post-Impressionism"
+ },
+ {
+  "id": "seurat",
+  "name": "Georges Seurat",
+  "era": "Post-Impressionism"
+ },
+ {
+  "id": "toulouselautrec",
+  "name": "Henri de Toulouse-Lautrec",
+  "era": "Post-Impressionism"
+ },
+ {
+  "id": "whistler",
+  "name": "James McNeill Whistler",
+  "era": "Aestheticism"
+ },
+ {
+  "id": "sargent",
+  "name": "John Singer Sargent",
+  "era": "Realism"
+ },
+ {
+  "id": "homer",
+  "name": "Winslow Homer",
+  "era": "Realism"
+ },
+ {
+  "id": "rousseau",
+  "name": "Henri Rousseau",
+  "era": "Post-Impressionism"
+ },
+ {
+  "id": "rodin",
+  "name": "Auguste Rodin",
+  "era": "Modern Sculpture"
+ },
+ {
+  "id": "klimt",
+  "name": "Gustav Klimt",
+  "era": "Vienna Secession"
+ },
+ {
+  "id": "schiele",
+  "name": "Egon Schiele",
+  "era": "Expressionism"
+ },
+ {
+  "id": "munch",
+  "name": "Edvard Munch",
+  "era": "Expressionism"
+ },
+ {
+  "id": "kandinsky",
+  "name": "Vasily Kandinsky",
+  "era": "Abstraction"
+ },
+ {
+  "id": "mondrian",
+  "name": "Piet Mondrian",
+  "era": "Abstraction"
+ },
+ {
+  "id": "klee",
+  "name": "Paul Klee",
+  "era": "Modernism"
+ },
+ {
+  "id": "modigliani",
+  "name": "Amedeo Modigliani",
+  "era": "Modernism"
+ },
+ {
+  "id": "matisse",
+  "name": "Henri Matisse",
+  "era": "Fauvism"
+ },
+ {
+  "id": "kirchner",
+  "name": "Ernst Ludwig Kirchner",
+  "era": "Expressionism"
+ },
+ {
+  "id": "marc",
+  "name": "Franz Marc",
+  "era": "Expressionism"
+ },
+ {
+  "id": "bonnard",
+  "name": "Pierre Bonnard",
+  "era": "Post-Impressionism"
+ },
+ {
+  "id": "vuillard",
+  "name": "Édouard Vuillard",
+  "era": "Post-Impressionism"
+ },
+ {
+  "id": "gris",
+  "name": "Juan Gris",
+  "era": "Cubism"
+ },
+ {
+  "id": "wenzhengming",
+  "name": "Wen Zhengming",
+  "era": "Chinese Painting"
+ },
+ {
+  "id": "hokusai",
+  "name": "Katsushika Hokusai",
+  "era": "Japanese Ukiyo-e"
+ },
+ {
+  "id": "hiroshige",
+  "name": "Utagawa Hiroshige",
+  "era": "Japanese Ukiyo-e"
+ },
+ {
+  "id": "utamaro",
+  "name": "Kitagawa Utamaro",
+  "era": "Japanese Ukiyo-e"
+ },
+ {
+  "id": "jakuchu",
+  "name": "Itō Jakuchū",
+  "era": "Japanese Edo Painting"
+ }
+]

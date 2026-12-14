@@ -5,23 +5,33 @@ final class ContentStore: ObservableObject {
     @Published private(set) var lessons: [Lesson] = []
     @Published private(set) var artists: [Artist] = []
     @Published private(set) var quiz: [QuizQuestion] = []
+    @Published private(set) var newsSources: [NewsSource] = []
+    @Published private(set) var newsKeywords: [String] = []
 
     init() {
         guard let url = Bundle.main.url(forResource: "content", withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let bundle = try? JSONDecoder().decode(ContentBundle.self, from: data) else {
-            return
+              let data = try? Data(contentsOf: url) else { return }
+        do {
+            let bundle = try JSONDecoder().decode(ContentBundle.self, from: data)
+            lessons = bundle.lessons.sorted { $0.number < $1.number }
+            artists = bundle.artists
+            quiz = bundle.quiz
+            newsSources = bundle.newsSources
+            newsKeywords = bundle.newsKeywords
+        } catch {
+            print("content.json could not be decoded: \(error)")
         }
-        lessons = bundle.lessons.sorted { $0.number < $1.number }
-        artists = bundle.artists
-        quiz = bundle.quiz
     }
+
+    func artist(id: String) -> Artist? { artists.first { $0.id == id } }
 
     /// Same artist for everyone on the same calendar day, rotating through the list.
     var artistOfTheDay: Artist? {
         guard !artists.isEmpty else { return nil }
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
-        return artists[day % artists.count]
+        // Stride through the list so consecutive days jump between eras.
+        let index = (day * 37) % artists.count
+        return artists[index]
     }
 
     func questions(ids: [String]) -> [QuizQuestion] {
@@ -35,9 +45,14 @@ final class ProgressStore: ObservableObject {
     @AppStorage("lastActiveDay") private var lastActiveDay: String = ""
     @AppStorage("quizCorrect") var quizCorrect: Int = 0
     @AppStorage("quizAnswered") var quizAnswered: Int = 0
+    @AppStorage("seenArtists") private var seenRaw: String = ""
 
     var completedLessons: Set<String> {
         Set(completedRaw.split(separator: ",").map(String.init))
+    }
+
+    var seenArtists: Set<String> {
+        Set(seenRaw.split(separator: ",").map(String.init))
     }
 
     func nextLesson(_ lessons: [Lesson]) -> Lesson? {
@@ -50,6 +65,14 @@ final class ProgressStore: ObservableObject {
         set.insert(lesson.id)
         completedRaw = set.sorted().joined(separator: ",")
         markActiveToday()
+        objectWillChange.send()
+    }
+
+    func markSeen(artist: Artist) {
+        var set = seenArtists
+        guard !set.contains(artist.id) else { return }
+        set.insert(artist.id)
+        seenRaw = set.sorted().joined(separator: ",")
         objectWillChange.send()
     }
 

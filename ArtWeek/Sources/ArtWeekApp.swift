@@ -4,12 +4,16 @@ import SwiftUI
 struct ArtWeekApp: App {
     @StateObject private var content = ContentStore()
     @StateObject private var progress = ProgressStore()
+    @StateObject private var images = ImageStore()
+    @StateObject private var news = NewsStore()
 
     var body: some Scene {
         WindowGroup {
             RootView()
                 .environmentObject(content)
                 .environmentObject(progress)
+                .environmentObject(images)
+                .environmentObject(news)
         }
     }
 }
