@@ -1,0 +1,13 @@
+name: Runner check
+on:
+  push:
+    branches: ['claude/runner-check-*']
+jobs:
+  ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
+  macos15:
+    runs-on: macos-15
+    steps:
+      - run: xcodebuild -version
