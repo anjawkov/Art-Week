@@ -1,0 +1,276 @@
+{
+  "lessons": [
+    {
+      "id": "l01",
+      "chapter": 1,
+      "number": 1,
+      "title": "Primary vs. secondary market",
+      "financeTerms": "The primary market is the IPO: a gallery sells a new work for the first time at a price it sets. The secondary market is trading: the work is resold, at auction or privately, and the price is set by demand.",
+      "cards": [
+        "Every artwork is sold for the first time exactly once. That first sale, usually by the artist's gallery, is the primary market.",
+        "Galleries set primary prices deliberately. They raise them slowly and often choose who may buy, to keep prices stable and to place works in respected collections.",
+        "Every later sale is the secondary market: auction houses like Christie's, Sotheby's and Phillips, and private dealers.",
+        "Secondary prices can be far above or below primary prices. A strong auction result often lets the gallery raise its primary prices next season."
+      ],
+      "keyTakeaway": "Primary prices are set by the gallery, secondary prices by the market. Watching the gap between them tells you how much demand there is for an artist.",
+      "quizIds": [
+        "q-l01-1",
+        "q-l01-2"
+      ]
+    },
+    {
+      "id": "l02",
+      "chapter": 1,
+      "number": 2,
+      "title": "Galleries and artist representation",
+      "financeTerms": "A gallery acts like an underwriter and market maker: it brings the artist to market, manages supply and protects the price level.",
+      "cards": [
+        "When a gallery represents an artist, it shows their work, sells it, and builds their career with museums, critics and collectors.",
+        "Galleries usually keep about half of the sale price as commission. In return they pay for exhibitions, art fairs and promotion.",
+        "Top galleries such as Gagosian, Hauser & Wirth, David Zwirner and Pace work with many of the most valuable living artists.",
+        "Popular artists have waiting lists. Galleries may ask buyers not to resell quickly at auction, to avoid speculation."
+      ],
+      "keyTakeaway": "Which gallery represents an artist is one of the strongest signals of market value for living artists.",
+      "quizIds": [
+        "q-l02-1",
+        "q-l02-2"
+      ]
+    }
+  ],
+  "artists": [
+    {
+      "id": "monet",
+      "name": "Claude Monet",
+      "lifespan": "1840–1926",
+      "group": "Classic and Modern",
+      "bio": "French painter and leading figure of Impressionism, the movement named after one of his paintings. He painted the same motifs again and again to capture changing light.",
+      "career": [
+        "Grew up in Le Havre, first known for caricatures",
+        "Studied in Paris, met Renoir, Sisley and Bazille",
+        "1874: first Impressionist exhibition with Impression, Sunrise",
+        "1883: settled in Giverny and built his garden",
+        "Late decades: the large Water Lilies series"
+      ],
+      "topWorks": [
+        {
+          "title": "Impression, Sunrise",
+          "year": "1872",
+          "location": "Musée Marmottan Monet, Paris"
+        },
+        {
+          "title": "Woman with a Parasol",
+          "year": "1875",
+          "location": "National Gallery of Art, Washington"
+        },
+        {
+          "title": "Water Lilies (Nymphéas)",
+          "year": "1914–1926",
+          "location": "Musée de l'Orangerie, Paris"
+        }
+      ],
+      "marketFact": "Meules (Haystacks) sold for $110.7 million in 2019",
+      "marketSource": "Sotheby's New York, May 2019",
+      "whyMarketCares": "Series works let the market compare similar pieces directly, which makes Monet one of the most liquid names at the top end."
+    },
+    {
+      "id": "vangogh",
+      "name": "Vincent van Gogh",
+      "lifespan": "1853–1890",
+      "group": "Classic and Modern",
+      "bio": "Dutch Post-Impressionist who painted for only about ten years and sold very little in his lifetime. Today he is among the most famous and most expensive painters.",
+      "career": [
+        "Worked for the art dealer Goupil & Cie",
+        "Started painting around 1880",
+        "1886: moved to Paris and brightened his palette",
+        "1888: Arles, the Sunflowers and the Yellow House",
+        "1889–1890: Saint-Rémy and Auvers-sur-Oise"
+      ],
+      "topWorks": [
+        {
+          "title": "The Starry Night",
+          "year": "1889",
+          "location": "Museum of Modern Art, New York"
+        },
+        {
+          "title": "Sunflowers",
+          "year": "1888",
+          "location": "National Gallery, London"
+        },
+        {
+          "title": "Café Terrace at Night",
+          "year": "1888",
+          "location": "Kröller-Müller Museum, Otterlo"
+        }
+      ],
+      "marketFact": "Verger avec cyprès sold for $117.2 million in 2022",
+      "marketSource": "Christie's New York, November 2022 (Paul G. Allen Collection)",
+      "whyMarketCares": "Very few major works remain in private hands, so scarcity and a famous life story drive prices."
+    },
+    {
+      "id": "klimt",
+      "name": "Gustav Klimt",
+      "lifespan": "1862–1918",
+      "group": "Classic and Modern",
+      "bio": "Austrian painter and co-founder of the Vienna Secession, known for gold leaf, ornament and portraits of Viennese society women.",
+      "career": [
+        "Trained at the Vienna School of Arts and Crafts",
+        "Decorated public buildings with his brother Ernst",
+        "1897: co-founded the Vienna Secession",
+        "Around 1899–1910: his Golden Period",
+        "Later years: colourful portraits and landscapes"
+      ],
+      "topWorks": [
+        {
+          "title": "The Kiss",
+          "year": "1907–1908",
+          "location": "Belvedere, Vienna"
+        },
+        {
+          "title": "Portrait of Adele Bloch-Bauer I",
+          "year": "1907",
+          "location": "Neue Galerie, New York"
+        },
+        {
+          "title": "Beethoven Frieze",
+          "year": "1902",
+          "location": "Secession Building, Vienna"
+        }
+      ],
+      "marketFact": "Dame mit Fächer sold for £85.3 million in 2023, then a European auction record",
+      "marketSource": "Sotheby's London, June 2023",
+      "whyMarketCares": "Restitution cases and few available masterpieces make every major Klimt sale a market event."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-l01-1",
+      "kind": "lesson",
+      "prompt": "Who usually sets the price when a new work is sold for the first time?",
+      "options": [
+        "The artist's gallery",
+        "An auction house",
+        "An art index",
+        "The buyer"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first sale is the primary market, and the gallery sets that price."
+    },
+    {
+      "id": "q-l01-2",
+      "kind": "lesson",
+      "prompt": "A Christie's auction of a work owned by a collector is part of the …",
+      "options": [
+        "Primary market",
+        "Secondary market",
+        "Grey market",
+        "Fund market"
+      ],
+      "answerIndex": 1,
+      "explanation": "Any resale after the first sale is the secondary market."
+    },
+    {
+      "id": "q-l02-1",
+      "kind": "lesson",
+      "prompt": "What share of the sale price does a gallery typically keep?",
+      "options": [
+        "About 10%",
+        "About 25%",
+        "About 50%",
+        "About 90%"
+      ],
+      "answerIndex": 2,
+      "explanation": "A 50/50 split between artist and gallery is common on the primary market."
+    },
+    {
+      "id": "q-l02-2",
+      "kind": "lesson",
+      "prompt": "Why might a gallery ask a buyer not to resell at auction soon?",
+      "options": [
+        "To avoid taxes",
+        "To keep prices stable and prevent speculation",
+        "Because auctions are illegal",
+        "To lower the artist's prices"
+      ],
+      "answerIndex": 1,
+      "explanation": "Fast flips can push prices up or down sharply, which hurts the artist's long-term market."
+    },
+    {
+      "id": "q-a-1",
+      "kind": "artist-to-work",
+      "prompt": "Which painting gave Impressionism its name?",
+      "options": [
+        "The Starry Night",
+        "Impression, Sunrise",
+        "The Kiss",
+        "Sunflowers"
+      ],
+      "answerIndex": 1,
+      "explanation": "A critic mocked Monet's Impression, Sunrise in 1874, and the name stuck."
+    },
+    {
+      "id": "q-a-2",
+      "kind": "work-to-artist",
+      "prompt": "Who painted The Kiss (1907–1908)?",
+      "options": [
+        "Egon Schiele",
+        "Gustav Klimt",
+        "Edvard Munch",
+        "Claude Monet"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Kiss is Klimt's best-known work from his Golden Period, now in the Belvedere in Vienna."
+    },
+    {
+      "id": "q-a-3",
+      "kind": "work-to-artist",
+      "prompt": "Who painted The Starry Night (1889)?",
+      "options": [
+        "Paul Gauguin",
+        "Paul Cézanne",
+        "Vincent van Gogh",
+        "Georges Seurat"
+      ],
+      "answerIndex": 2,
+      "explanation": "Van Gogh painted it in the asylum at Saint-Rémy. It hangs at MoMA in New York."
+    },
+    {
+      "id": "q-a-4",
+      "kind": "artist-to-work",
+      "prompt": "Where did Monet build the garden he painted for decades?",
+      "options": [
+        "Arles",
+        "Giverny",
+        "Vienna",
+        "Le Havre"
+      ],
+      "answerIndex": 1,
+      "explanation": "Monet settled in Giverny in 1883. His pond became the Water Lilies series."
+    },
+    {
+      "id": "q-a-5",
+      "kind": "artist-to-work",
+      "prompt": "Which movement did Klimt co-found in 1897?",
+      "options": [
+        "Cubism",
+        "Vienna Secession",
+        "Bauhaus",
+        "Fauvism"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Vienna Secession broke away from the conservative academy."
+    },
+    {
+      "id": "q-a-6",
+      "kind": "work-to-artist",
+      "prompt": "Verger avec cyprès sold for $117.2 million in 2022. Who painted it?",
+      "options": [
+        "Claude Monet",
+        "Gustav Klimt",
+        "Vincent van Gogh",
+        "Paul Gauguin"
+      ],
+      "answerIndex": 2,
+      "explanation": "It was sold at Christie's from the collection of Microsoft co-founder Paul G. Allen."
+    }
+  ]
+}
