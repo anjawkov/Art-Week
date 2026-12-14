@@ -20,13 +20,27 @@ struct QuizHomeView: View {
                     }
                 }
                 Section("Practice") {
-                    ForEach(QuizMode.allCases) { mode in
+                    ForEach([QuizMode.mixed, .pictures, .market, .prices]) { mode in
                         NavigationLink {
-                            QuizView(items: QuizEngine(content: content, images: images).make(mode: mode, count: 10))
+                            QuizView(items: QuizEngine(content: content, images: images)
+                                .make(mode: mode, count: 10, includePrices: progress.includePricesInQuiz))
                         } label: {
                             Label(mode.rawValue, systemImage: icon(mode))
                         }
                     }
+                    let mistakes = progress.reviewKeys.count
+                    NavigationLink {
+                        QuizView(items: QuizEngine(content: content, images: images)
+                            .review(keys: progress.reviewKeys, count: 10))
+                    } label: {
+                        Label("Review mistakes (\(mistakes))", systemImage: icon(.review))
+                    }
+                    .disabled(mistakes == 0)
+                }
+                Section {
+                    Toggle("Price guesses in mixed quizzes", isOn: $progress.includePricesInQuiz)
+                } footer: {
+                    Text("The Price Guess mode is always available on its own.")
                 }
                 Section {
                     Text("Picture questions are drawn from \(content.artists.reduce(0) { $0 + images.images(for: $1).count }) images, including the ones you added.")
@@ -43,6 +57,8 @@ struct QuizHomeView: View {
         case .mixed: return "shuffle"
         case .pictures: return "photo.on.rectangle"
         case .market: return "chart.line.uptrend.xyaxis"
+        case .prices: return "dollarsign.circle"
+        case .review: return "arrow.counterclockwise"
         }
     }
 }
@@ -116,6 +132,14 @@ struct QuizView: View {
             case .oddOneOut(let images, let answer, _):
                 prompt("Three of these are by the same artist. Which one is not?")
                 imageGrid(images, answer: answer)
+            case .priceGuess(let record, let artist, let image):
+                PriceGuessView(record: record, artist: artist, image: image, onZoom: { zoomed = $0 }) { good in
+                    guard selected == nil else { return }
+                    selected = good ? 1 : 0
+                    if good { score += 1 }
+                    progress.recordPriceGuess(good: good)
+                }
+                .id(item.id)
             }
             if selected != nil {
                 Text(item.explanation)
@@ -152,6 +176,7 @@ struct QuizView: View {
         let correct = i == answer
         if correct { score += 1 }
         progress.record(correct: correct)
+        progress.noteAnswer(key: items[index].reviewKey, correct: correct)
     }
 
     private func textOptions(_ options: [String], answer: Int) -> some View {
@@ -212,5 +237,93 @@ struct QuizView: View {
         if i == answer { return .green }
         if i == selected { return .red }
         return .clear
+    }
+}
+
+
+/// Estimate an auction price on a logarithmic slider, then see the real result.
+struct PriceGuessView: View {
+    let record: PriceRecord
+    let artist: Artist
+    let image: ArtImage?
+    var onZoom: (ArtImage) -> Void
+    var onDone: (Bool) -> Void
+
+    // log10 of the price in USD: 5 = $100,000, 9 = $1 billion
+    @State private var logGuess: Double = 7
+    @State private var revealed = false
+
+    private var guess: Double { pow(10, logGuess) }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Text("Guess the price")
+                .font(.system(.title3, design: .serif).weight(.semibold))
+            if let image {
+                ArtImageView(art: image, maxPixel: 1000, contentMode: .fit)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 240)
+                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                    .onTapGesture { onZoom(image) }
+                if image.title.lowercased() != record.work.lowercased() {
+                    Text("Picture: another work by \(artist.name)")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            VStack(alignment: .leading, spacing: 4) {
+                Text(record.work).font(.headline)
+                Text("\(artist.name) · \(record.made)")
+                Text(record.sale).foregroundStyle(.secondary)
+            }
+            VStack(spacing: 6) {
+                Text(Self.format(guess))
+                    .font(.system(.largeTitle, design: .rounded).weight(.bold))
+                    .monospacedDigit()
+                Slider(value: $logGuess, in: 5...8.7)
+                    .disabled(revealed)
+                HStack {
+                    Text("$100k").font(.caption2)
+                    Spacer()
+                    Text("$500m").font(.caption2)
+                }
+                .foregroundStyle(.secondary)
+            }
+            if !revealed {
+                Button("Lock in my guess") {
+                    revealed = true
+                    onDone(ratio <= 2)
+                }
+                .buttonStyle(.borderedProminent)
+            } else {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("Actual: \(Self.format(record.usd))")
+                        .font(.title2.weight(.semibold))
+                    Text(verdict)
+                        .font(.headline)
+                        .foregroundStyle(ratio <= 2 ? .green : (ratio <= 4 ? .orange : .red))
+                    Text(String(format: "Your guess was %.1f× %@ the result.", ratio, guess >= record.usd ? "above" : "below"))
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+            }
+        }
+    }
+
+    private var ratio: Double { max(guess, record.usd) / min(guess, record.usd) }
+
+    private var verdict: String {
+        switch ratio {
+        case ..<1.5: return "Excellent, auction-house specialist level"
+        case ..<2: return "Close"
+        case ..<4: return "Right ballpark"
+        default: return "Way off"
+        }
+    }
+
+    static func format(_ usd: Double) -> String {
+        if usd >= 1_000_000_000 { return String(format: "$%.2fbn", usd / 1_000_000_000) }
+        if usd >= 1_000_000 { return String(format: usd >= 10_000_000 ? "$%.0fm" : "$%.1fm", usd / 1_000_000) }
+        return String(format: "$%.0fk", usd / 1_000)
     }
 }

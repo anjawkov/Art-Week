@@ -13,17 +13,23 @@ struct QuizItem: Identifiable {
         case imageToEra(image: ArtImage, options: [String], answer: Int)
         /// Four images, three by one artist: find the odd one out.
         case oddOneOut(images: [ArtImage], answer: Int, artist: String)
+        /// Estimate an auction price.
+        case priceGuess(record: PriceRecord, artist: Artist, image: ArtImage?)
     }
 
     let id = UUID()
     let kind: Kind
     let explanation: String
+    /// Identifies the question for the "review mistakes" list.
+    var reviewKey: String? = nil
 }
 
 enum QuizMode: String, CaseIterable, Identifiable {
     case mixed = "Mixed"
     case pictures = "Pictures"
     case market = "Art market"
+    case prices = "Price Guess"
+    case review = "Review mistakes"
     var id: String { rawValue }
 }
 
@@ -42,7 +48,13 @@ struct QuizEngine {
         }
     }
 
-    func make(mode: QuizMode, count: Int) -> [QuizItem] {
+    func make(mode: QuizMode, count: Int, includePrices: Bool = true) -> [QuizItem] {
+        if mode == .prices {
+            return content.prices.shuffled().prefix(count).compactMap(priceItem)
+        }
+        if mode == .review {
+            return []
+        }
         var items: [QuizItem] = []
         let text = (mode == .market ? content.quiz.filter { $0.kind == "lesson" } : content.quiz).shuffled()
         var textIndex = 0
@@ -52,18 +64,48 @@ struct QuizEngine {
             case .market: wantText = true
             case .pictures: wantText = false
             case .mixed: wantText = i % 3 == 2
+            case .prices, .review: wantText = false
             }
-            if wantText, textIndex < text.count {
+            if mode == .mixed, includePrices, i % 5 == 4, let record = content.prices.randomElement(),
+               let item = priceItem(record) {
+                items.append(item)
+            } else if wantText, textIndex < text.count {
                 let q = text[textIndex]
                 textIndex += 1
-                items.append(QuizItem(kind: .text(q), explanation: q.explanation))
+                items.append(textItem(q))
             } else if let item = pictureQuestion() {
                 items.append(item)
             } else if textIndex < text.count {
                 let q = text[textIndex]
                 textIndex += 1
-                items.append(QuizItem(kind: .text(q), explanation: q.explanation))
+                items.append(textItem(q))
             }
+        }
+        return items
+    }
+
+    func textItem(_ q: QuizQuestion) -> QuizItem {
+        QuizItem(kind: .text(q), explanation: q.explanation, reviewKey: "text:\(q.id)")
+    }
+
+    func priceItem(_ record: PriceRecord) -> QuizItem? {
+        guard let artist = content.artist(id: record.artistId) else { return nil }
+        let image = images.images(for: artist).first { $0.title.lowercased() == record.work.lowercased() }
+            ?? images.images(for: artist).first
+        return QuizItem(kind: .priceGuess(record: record, artist: artist, image: image), explanation: record.note)
+    }
+
+    /// Rebuilds questions the user got wrong before.
+    func review(keys: [String], count: Int) -> [QuizItem] {
+        let entries = pool
+        var items: [QuizItem] = []
+        for key in keys.shuffled() {
+            if key.hasPrefix("text:"), let q = content.quiz.first(where: { "text:\($0.id)" == key }) {
+                items.append(textItem(q))
+            } else if key.hasPrefix("img:"), let e = entries.first(where: { "img:\($0.image.id)" == key }) {
+                items.append(imageToArtist(for: e))
+            }
+            if items.count == count { break }
         }
         return items
     }
@@ -89,11 +131,16 @@ struct QuizEngine {
 
     private func imageToArtist(_ entries: [Entry]) -> QuizItem? {
         guard let e = entries.randomElement() else { return nil }
+        return imageToArtist(for: e)
+    }
+
+    private func imageToArtist(for e: Entry) -> QuizItem {
         var names = distractors(for: e.artist, count: 3).map(\.name) + [e.artist.name]
         names.shuffle()
         let answer = names.firstIndex(of: e.artist.name) ?? 0
         return QuizItem(kind: .imageToArtist(image: e.image, options: names, answer: answer),
-                        explanation: "\(e.image.title) is by \(e.artist.name) (\(e.artist.era)).")
+                        explanation: "\(e.image.title) is by \(e.artist.name) (\(e.artist.era)).",
+                        reviewKey: "img:\(e.image.id)")
     }
 
     private func artistToImage(_ entries: [Entry]) -> QuizItem? {

@@ -29,6 +29,8 @@ struct RootView: View {
                 .tabItem { Label("Artists", systemImage: "paintpalette") }
             QuizHomeView()
                 .tabItem { Label("Quiz", systemImage: "questionmark.circle") }
+            ProgressTab()
+                .tabItem { Label("Progress", systemImage: "chart.bar") }
         }
     }
 }

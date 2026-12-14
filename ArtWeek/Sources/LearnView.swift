@@ -9,6 +9,14 @@ struct LearnView: View {
     var body: some View {
         NavigationStack {
             List {
+                Section {
+                    NavigationLink { FairsView() } label: {
+                        Label("Fair calendar", systemImage: "calendar")
+                    }
+                    NavigationLink { GlossaryView() } label: {
+                        Label("Glossary", systemImage: "character.book.closed")
+                    }
+                }
                 ForEach(chapterNames.keys.sorted(), id: \.self) { chapter in
                     let lessons = content.lessons.filter { $0.chapter == chapter }
                     if !lessons.isEmpty {
