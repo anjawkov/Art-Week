@@ -34,6 +34,10 @@ workflows:
           mkdir -p Payload
           cp -R build/Build/Products/Release-iphoneos/ArtWeek.app Payload/
           zip -qry ArtWeek.ipa Payload
-          ls -lh ArtWeek.ipa
+          # Same IPA wrapped in a .zip: iPhone Safari saves a .zip to the
+          # Files app instead of trying to open the .ipa elsewhere.
+          zip -q ArtWeek-ipa.zip ArtWeek.ipa
+          ls -lh ArtWeek.ipa ArtWeek-ipa.zip
     artifacts:
       - ArtWeek.ipa
+      - ArtWeek-ipa.zip
