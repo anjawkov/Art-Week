@@ -1,0 +1,5 @@
+build/
+Payload/
+*.ipa
+ArtWeek.xcodeproj/
+.DS_Store
